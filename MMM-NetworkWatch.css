@@ -1,0 +1,47 @@
+.MMM-NetworkWatch .nw {
+  font: 300 18px/1.2 "Roboto Condensed", sans-serif;
+  color: #aaa;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+.MMM-NetworkWatch .nw-headings,
+.MMM-NetworkWatch .nw-row {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 4em 28%;
+  align-items: baseline;
+  gap: 6px;
+  padding: 3px 0;
+}
+.MMM-NetworkWatch .nw-row span:first-child {
+  font-size: 17px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.MMM-NetworkWatch .nw-row span:last-child { text-align:right; font-size:16px; overflow-wrap:anywhere; }
+.MMM-NetworkWatch .nw-colour .nw-Online span:nth-child(2) {color:#85d899}
+.MMM-NetworkWatch .nw-colour :is(.nw-Retry,.nw-Slow) span:nth-child(2) {color:#f0c36c}
+.MMM-NetworkWatch .nw-colour :is(.nw-Offline,.nw-Error) span:nth-child(2) {color:#ff8585}
+.MMM-NetworkWatch .nw-summary {
+  border-top: 1px solid #444;
+  margin-top: 5px;
+  padding-top: 6px;
+  text-align: center;
+  font-size: 15px;
+  white-space: pre-wrap;
+}
+
+/* Keep the heading aligned with device names in right-hand regions. */
+.MMM-NetworkWatch header,
+.MMM-NetworkWatch .module-header {
+  text-align: left !important;
+}
+
+.MMM-NetworkWatch .nw-headings { color: #999; padding-bottom: 4px; }
+.MMM-NetworkWatch .nw-headings span { font-size: 13px; }
+.MMM-NetworkWatch .nw-headings span:last-child {
+  text-align: right;
+  white-space: nowrap;
+  justify-self: end;
+}
+.MMM-NetworkWatch .nw-headings span:nth-child(2) { justify-self: start; }

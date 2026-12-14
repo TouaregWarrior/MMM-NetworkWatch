@@ -1,0 +1,25 @@
+{
+  "name": "mmm-networkwatch",
+  "version": "1.0.0",
+  "description": "Monitor network devices and services on MagicMirror² using ping, TCP and HTTP(S) checks.",
+  "author": "TouaregWarrior",
+  "keywords": [
+    "magicmirror",
+    "network",
+    "ping",
+    "latency",
+    "monitoring"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-NetworkWatch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TouaregWarrior/MMM-NetworkWatch/issues"
+  },
+  "homepage": "https://github.com/TouaregWarrior/MMM-NetworkWatch#readme"
+}
