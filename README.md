@@ -122,12 +122,18 @@ Run `npm test` from the module folder. Tests use loopback connections and simula
 
 ## Support
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/touaregwarrior)
+If you find this module useful, please consider buying me a coffee to support its continued development.
+
+All my MagicMirror modules are developed and maintained in my spare time. Your support is greatly appreciated.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/touaregwarrior)
 
 ## License
 
-[MIT](LICENSE.md). Based on the MMM-Template by Dennis Rosenbaum.
+[MIT](LICENSE) © TouaregWarrior
 
 ## Changelog
+
+[View changes](CHANGELOG.md)
 
 See [CHANGELOG.md](CHANGELOG.md).
