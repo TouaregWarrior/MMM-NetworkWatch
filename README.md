@@ -47,14 +47,12 @@ Restart MagicMirror after installing, updating or changing settings. If your PM2
 Add the object inside this example array to your existing modules array in `config/config.js`. This first check uses the mirror server itself.
 
 ```js
-modules: [
   {
     module: "MMM-NetworkWatch",
     position: "top_right",
     header: "Network Watch",
     config: { devices: [{ name: "Mirror host", host: "127.0.0.1" }] }
-  }
-]
+  },
 ```
 
 Full example with illustrative addresses. Replace them with your own devices and use a read-only URL that accepts GET.
@@ -82,7 +80,7 @@ Full example with illustrative addresses. Replace them with your own devices and
       { name: "Test mirror", type: "http", url: "http://192.168.1.30:8080/" }
     ]
   }
-}
+},
 ```
 
 ## Configuration Options
