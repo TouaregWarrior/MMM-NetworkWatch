@@ -6,7 +6,6 @@ A compact network monitor for [MagicMirror²](https://magicmirror.builders/) by 
 
 ![MMM-NetworkWatch with sample readings](MMM-NetworkWatch.png)
 
-Rendered with sample readings. The header is left-aligned in every region.
 
 ## Features
 
